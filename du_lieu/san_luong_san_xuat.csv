@@ -1,0 +1,23 @@
+﻿Nguồn,Ngày,Ca,Kíp,Nhà máy,Bộ phận,Máy / dây chuyền,Mã SP,Tên SP,Đơn vị,SL kế hoạch,Tổng SL,SL lỗi,SL đạt,Còn lại,Trạng thái,Mã phiếu / báo cáo
+Giao ca,2026-12-21,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),,Green Bird Đông trùng 185ml,,20000,,,20000,0,Đã gửi,3b20b0a2-9cd6-4c3e-9c02-4519c3d9b2d3
+Giao ca,2026-12-21,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),,Green Bird Babi dâu 72g,,20000,,,20000,0,Đã gửi,cff14e04-65f0-4813-9a92-06798864e818
+Phiếu nhập,2026-12-21,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Chai,20000,20005,5,20000,0,Đã xác nhận,6204bd43-b185-8e51-34da-62078e96c0a0
+Phiếu nhập,2026-12-21,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),30020009,BTP Green Bird Babi dâu 72g,Hũ,20000,20000,0,20000,0,Đã xác nhận,15a0a194-9806-4c45-a19b-f489c6005472
+Giao ca,2026-12-22,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,line chiết túi cháo,,Gói phôi cháo Green Bird thịt gà - Ly,,5000,,,5000,0,Đã gửi,09016c3b-41e2-4a1c-8800-66bfe1299978
+Giao ca,2026-12-22,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),,Green Bird Hạt chia 185ml,,16000,,,16000,0,Đã gửi,09016c3b-41e2-4a1c-8800-66bfe1299978
+Giao ca,2026-12-22,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),,Green Bird Đông trùng 185ml,,20000,,,20000,0,Đã gửi,79e7c5c9-b32f-415d-9987-266f5cd3c5b5
+Phiếu nhập,2026-12-22,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,line chiết túi cháo,30030013,Gói phôi cháo Green Bird thịt gà - Ly,Gói,5000,5300,300,5000,0,Đã xác nhận,838c2310-a7a0-48e9-a998-92f2744d35f0
+Phiếu nhập,2026-12-22,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020010,Green Bird Hạt chia 185ml,Chai,16000,16050,50,16000,0,Đã xác nhận,09821f33-a06c-bc8b-e926-8f6e20bbb9aa
+Phiếu nhập,2026-12-22,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Chai,20000,20000,0,20000,0,Đã xác nhận,fd9ba3d1-bcc9-4ae3-b158-d1defe2770d4
+Giao ca,2026-12-23,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),,Green Bird Sâm lát 72g,,,,,20000,,Đã gửi,6b3dc0a3-1874-4bfe-a585-0752176c62d9
+Giao ca,2026-12-23,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),,Green Bird Hạt chia 185ml,,20000,,,20000,0,Đã gửi,c1ac46ae-d9ab-4705-83fd-e83f1a1d70aa
+Giao ca,2026-12-23,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,,Green Bird lon đường phèn 240ml,,5000,,,4800,200,Đã gửi,c1ac46ae-d9ab-4705-83fd-e83f1a1d70aa
+Phiếu nhập,2026-12-23,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),30020014,Green Bird Sâm lát 72g,Hũ,,20020,20,20000,,Đã xác nhận,b41ff226-54e5-ad9a-ca21-21558a219128
+Phiếu nhập,2026-12-23,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020010,Green Bird Hạt chia 185ml,Chai,20000,20000,0,20000,0,Đã xác nhận,3d67b6d4-e35b-4f67-9065-00b68c46c49a
+Phiếu nhập,2026-12-23,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,30020015,Green Bird lon đường phèn 240ml,Lon,5000,5500,700,4800,200,Đã xác nhận,75f694c5-1842-41d1-8fe6-b726a1d11161
+Giao ca,2026-12-24,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),,Green Bird Đông trùng 185ml,,20000,,,20000,0,Đã gửi,fd47ee43-6c01-4434-8497-cb41474667bb
+Giao ca,2026-12-24,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,,Green Bird lon đường phèn 240ml,,30000,,,30000,0,Đã gửi,7b7bfed2-c98b-4255-82a6-f75a3f32eea5
+Phiếu nhập,2026-12-24,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Chai,20000,20050,50,20000,0,Đã xác nhận,9a3b0beb-c1b7-f38c-1bb1-7566744d4c9f
+Phiếu nhập,2026-12-24,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,30020015,Green Bird lon đường phèn 240ml,Lon,30000,32377,2377,30000,0,Đã xác nhận,c3f3d827-211d-49c9-98c7-86ef16dd153e
+Giao ca,2026-12-25,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),,Green Bird Sâm lát 72g,,16000,,,16000,0,Đã gửi,81e6f94b-2001-4d95-99a7-d26d089e78f8
+Phiếu nhập,2026-12-25,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động 72 ml (line 1),30020014,Green Bird Sâm lát 72g,Hũ,16000,16040,40,16000,0,Chờ xác nhận,da4a180d-2947-dbc1-13cf-1527e89a3b00
