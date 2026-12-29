@@ -1,16 +1,4 @@
 ﻿Ngày,Loại ngày,Ca,Kíp,Nhà máy,Bộ phận,Loại dòng,Người,Hình thức / kết quả,Số giờ,Lý do / lỗi vi phạm,Ghi chú,Định biên,Có mặt,Vắng cả ngày,Giờ vắng,Giờ tăng ca,Trạng thái báo cáo,Người giao,Mã báo cáo
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Kỷ luật,,,,,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,4,Đơn hàng gấp,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tổng hợp ca,,Kỷ luật: có vi phạm,,,,12,10,2,0,32,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Vắng,,Nghỉ cả ngày,,,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
-2026-12-07,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Vắng,,Nghỉ cả ngày,,,,,,,,,Đã gửi,,c58434aa-9472-4162-8c93-81c9ba8adea4
 2026-12-21,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,23f11320-6d65-48fd-be11-4c56ceea8156
 2026-12-21,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,23f11320-6d65-48fd-be11-4c56ceea8156
 2026-12-21,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,23f11320-6d65-48fd-be11-4c56ceea8156
@@ -111,3 +99,17 @@
 2026-12-27,Chủ nhật,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,8,Đơn hàng gấp,,,,,,,Đã gửi,,1140cd1b-5b3b-4b6c-bf92-d7fdb9193b38
 2026-12-27,Chủ nhật,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,8,Đơn hàng gấp,,,,,,,Đã gửi,,1140cd1b-5b3b-4b6c-bf92-d7fdb9193b38
 2026-12-27,Chủ nhật,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tổng hợp ca,,Kỷ luật: tốt,,,,,6,0,0,48,Đã gửi,,1140cd1b-5b3b-4b6c-bf92-d7fdb9193b38
+2026-12-28,Ngày thường,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Tổng hợp ca,,Kỷ luật: tốt,,,,10,10,0,0,0,Đã gửi,,8b21954d-54a6-409c-adaa-c4c882619bc5
+2026-12-28,Ngày thường,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Tổng hợp ca,,Kỷ luật: tốt,,,,13,13,0,0,0,Đã gửi,,9b21cd24-edc3-4477-b6e6-f9a4aa402845
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tăng ca,,,3.5,Đơn hàng gấp,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Tổng hợp ca,,Kỷ luật: tốt,,,,12,12,0,1,35,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b
+2026-12-28,Ngày thường,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,Vắng,,Xin nghỉ theo giờ,1,,,,,,,,Đã gửi,,b100c64a-5192-4ddc-aafa-120ba35a4f0b

@@ -1,7 +1,4 @@
 ﻿Nguồn,Khu,Ngày,Ca,Kíp,Nhà máy,Bộ phận,Máy / dây chuyền,Mã SP,Tên SP,Loại lỗi,Lỗi,SL lỗi,Ghi chú,Trạng thái,Mã phiếu / báo cáo
-Giao ca,Đóng gói,2026-12-07,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,,30020010,Green Bird Hạt chia 185ml,Trong quá trình,Lỗi nhãn do máy,25,,Đã gửi,c58434aa-9472-4162-8c93-81c9ba8adea4
-Giao ca,Đóng gói,2026-12-07,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,,30020010,Green Bird Hạt chia 185ml,Trong quá trình,Lỗi nhãn do máy,40,,Đã gửi,c58434aa-9472-4162-8c93-81c9ba8adea4
-Giao ca,Đóng gói,2026-12-07,CA 1,Kíp HC,Nhà máy Bình Chiểu,Đóng gói,,30020010,Green Bird Hạt chia 185ml,Trong quá trình,Lỗi nhãn do nguyên liệu,35,,Đã gửi,c58434aa-9472-4162-8c93-81c9ba8adea4
 Giao ca,Sản xuất,2026-12-21,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi nắp do máy,5,,Đã gửi,3b20b0a2-9cd6-4c3e-9c02-4519c3d9b2d3
 Giao ca,Sản xuất,2026-12-21,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020009,BTP Green Bird Babi dâu 72g,Trong quá trình,Lỗi nắp do máy,7,,Đã gửi,cff14e04-65f0-4813-9a92-06798864e818
 Phiếu nhập,Sản xuất,2026-12-21,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),5,,Đã xác nhận,6204bd43-b185-8e51-34da-62078e96c0a0
@@ -30,3 +27,8 @@ Giao ca,Sản xuất,2026-12-26,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất
 Giao ca,Sản xuất,2026-12-26,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,"Hụt nước, chiết tràn",27,,Đã gửi,0bea2ec0-5584-42d8-b0e2-0998e2f44563
 Giao ca,Sản xuất,2026-12-26,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi nắp do máy,4,,Đã gửi,0bea2ec0-5584-42d8-b0e2-0998e2f44563
 Phiếu nhập,Sản xuất,2026-12-26,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,30020015,Green Bird lon đường phèn 240ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),2000,,Đã xác nhận,35301648-2468-03bf-6837-a88b4a585365
+Giao ca,Sản xuất,2026-12-28,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Ít sợi,150,,Đã gửi,8b21954d-54a6-409c-adaa-c4c882619bc5
+Giao ca,Sản xuất,2026-12-28,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi nắp do máy,20,,Đã gửi,8b21954d-54a6-409c-adaa-c4c882619bc5
+Giao ca,Sản xuất,2026-12-28,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020015,Green Bird lon đường phèn 240ml,Trong quá trình,Lỗi không đạt theo máy đo độ cứng,2200,,Đã gửi,9b21cd24-edc3-4477-b6e6-f9a4aa402845
+Phiếu nhập,Sản xuất,2026-12-28,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),150,,Đã xác nhận,c92f9b86-45e4-0698-3955-130262485026
+Phiếu nhập,Sản xuất,2026-12-28,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,30020015,Green Bird lon đường phèn 240ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),2200,,Đã xác nhận,6e0e4ee2-43be-4b41-9550-1ff99397c06b
