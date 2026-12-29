@@ -1,15 +1,15 @@
 {
-  "cap_nhat_luc_gio_viet_nam": "2026-12-29 09:02",
+  "cap_nhat_luc_gio_viet_nam": "2026-12-30 06:50",
   "kem_ten_nguoi_va_ghi_chu": false,
   "so_dong": {
-    "san_luong_san_xuat": 32,
-    "san_luong_dong_goi": 173,
-    "loi_nguyen_lieu_san_xuat": 0,
-    "loi_qc_dau_vao_dong_goi": 226,
-    "loi_trong_qua_trinh": 33,
-    "dung_may": 91,
-    "con_nguoi": 114,
-    "oee_theo_ngay": 175,
-    "oee_chi_tiet": 152
+    "san_luong_san_xuat": 42,
+    "san_luong_dong_goi": 183,
+    "loi_nguyen_lieu_san_xuat": 1,
+    "loi_qc_dau_vao_dong_goi": 236,
+    "loi_trong_qua_trinh": 43,
+    "dung_may": 111,
+    "con_nguoi": 130,
+    "oee_theo_ngay": 200,
+    "oee_chi_tiet": 181
   }
 }
