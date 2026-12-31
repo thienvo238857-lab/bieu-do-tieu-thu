@@ -45,3 +45,10 @@ Phiếu nhập,Sản xuất,2026-12-29,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản
 Giao ca,Sản xuất,2026-12-30,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020015,Green Bird lon đường phèn 240ml,Trong quá trình,Lỗi không đạt theo máy đo độ cứng,1500,,Đã gửi,92f502d3-1ea9-4a02-85ad-ca3b79372c64
 Giao ca,Sản xuất,2026-12-30,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi nắp do máy,11,,Đã gửi,4b09cad1-72de-43ae-ad0b-64e35ed9f8b2
 Phiếu nhập,Sản xuất,2026-12-30,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất yến lon,30020015,Green Bird lon đường phèn 240ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),1500,,Đã xác nhận,0ef5f821-acb7-4da9-bcfd-7b5dcfbd3e1a
+Giao ca,Sản xuất,2026-12-31,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,"Hụt nước, chiết tràn",50,,Đã gửi,e34bae79-cd29-4e4a-9cbb-7d50564819f3
+Giao ca,Sản xuất,2026-12-31,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,,30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi nắp do máy,12,,Đã gửi,e34bae79-cd29-4e4a-9cbb-7d50564819f3
+Giao ca,Sản xuất,2026-12-31,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020010,Green Bird Hạt chia 185ml,Trong quá trình,"Hụt nước, chiết tràn",18,,Đã gửi,52e9294f-c640-49bd-b326-86e3c4cdeac4
+Giao ca,Sản xuất,2026-12-31,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30020010,Green Bird Hạt chia 185ml,Trong quá trình,Lỗi nắp do máy,6,,Đã gửi,52e9294f-c640-49bd-b326-86e3c4cdeac4
+Giao ca,Sản xuất,2026-12-31,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,,30030008,Gói dầu cháo thịt bằm,Trong quá trình,Lỗi khác (ghi rõ ở ghi chú),165,,Đã gửi,52e9294f-c640-49bd-b326-86e3c4cdeac4
+Phiếu nhập,Sản xuất,2026-12-31,CA 1,Kíp C,Nhà máy Bình Chiểu,Sản xuất,Line sản xuất tự động hũ 185 ml (line 2),30020011,Green Bird Đông trùng 185ml,Trong quá trình,Lỗi trong quá trình (chưa phân loại),50,,Đã xác nhận,fbc6f7df-a485-4de7-a89f-fec5a891db56
+Phiếu nhập,Sản xuất,2026-12-31,CA 2,Kíp D,Nhà máy Bình Chiểu,Sản xuất,BC-SX-CTD01 · Máy chiết túi dầu,30030008,Gói dầu cháo thịt bằm,Trong quá trình,Lỗi trong quá trình (chưa phân loại),165,,Đã xác nhận,163e8090-4aab-4bfb-9698-e02a0235fb8e
